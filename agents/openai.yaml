@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Figure Composer"
+  short_description: "Group image panels into manuscript figures."
+  default_prompt: "Use $paper-figure-composer to analyze this folder of panel images and assemble Fig.1, Fig.2, and later manuscript figures."
